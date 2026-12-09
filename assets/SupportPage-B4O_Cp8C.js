@@ -1,1 +1,0 @@
-import{a as e,n as t,t as n}from"./jsx-runtime-n5LQ9ujS.js";import{J as r,l as i}from"./index-CYJuHTMC.js";var a=e(t(),1),o=n();function s(){let e=i(e=>e.openChat);return(0,a.useEffect)(()=>e(),[e]),(0,o.jsx)(r,{to:`/exchange`,replace:!0})}export{s as SupportPage};

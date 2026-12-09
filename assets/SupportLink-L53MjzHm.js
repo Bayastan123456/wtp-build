@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-n5LQ9ujS.js";import{l as t}from"./index-CYJuHTMC.js";var n=e();function r({onClick:e,...r}){let i=t(e=>e.openChat);return(0,n.jsx)(`a`,{href:`/support`,onClick:t=>{e?.(t),!(t.defaultPrevented||t.metaKey||t.ctrlKey||t.shiftKey)&&(t.preventDefault(),i())},...r})}export{r as t};
