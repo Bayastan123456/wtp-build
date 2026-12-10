@@ -1,1 +1,0 @@
-import{a as e,n as t}from"./jsx-runtime-n5LQ9ujS.js";import{_ as n}from"./store-CkXXVBRL.js";import{t as r}from"./useTranslation-ALDSQZBu.js";var i=e(t(),1);function a(){let{t:e}=r(),[t,a]=(0,i.useState)(!1);async function o(t){await navigator.clipboard.writeText(t),a(!0),n.success(e(`common.copied`)),setTimeout(()=>a(!1),1500)}return{copy:o,copied:t}}export{a as t};
