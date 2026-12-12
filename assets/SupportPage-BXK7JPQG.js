@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-n5LQ9ujS.js";import{F as t,n}from"./index-DNwL6vAi.js";var r=e();function i(){return(0,r.jsx)(t,{to:n(),replace:!0})}export{i as SupportPage};
