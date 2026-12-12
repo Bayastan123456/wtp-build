@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-n5LQ9ujS.js";import{t}from"./utils-D257jbaF.js";var n=e();function r({className:e,...r}){return(0,n.jsx)(`div`,{"aria-hidden":`true`,className:t(`animate-pulse rounded-lg bg-muted`,e),...r})}function i({label:e,className:t,children:r}){return(0,n.jsx)(`div`,{role:`status`,"aria-label":e,className:t,children:r})}export{i as n,r as t};
