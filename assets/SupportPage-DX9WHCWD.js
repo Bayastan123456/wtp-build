@@ -1,0 +1,1 @@
+import{at as e,bt as t,r as n}from"./index-CUwRW2AD.js";var r=e();function i(){return(0,r.jsx)(t,{to:n(),replace:!0})}export{i as SupportPage};
