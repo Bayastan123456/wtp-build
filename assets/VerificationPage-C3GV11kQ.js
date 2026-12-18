@@ -1,1 +1,0 @@
-import{t as e}from"./VerificationStatus-BP1-ujXA.js";import{at as t}from"./index-B12wj04Q.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as VerificationPage};
