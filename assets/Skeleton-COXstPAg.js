@@ -1,1 +1,0 @@
-import{S as e,Z as t}from"./index-DO6QKZMp.js";var n=t();function r({className:t,...r}){return(0,n.jsx)(`div`,{"aria-hidden":`true`,className:e(`animate-pulse rounded-lg bg-muted`,t),...r})}function i({label:e,className:t,children:r}){return(0,n.jsx)(`div`,{role:`status`,"aria-label":e,className:t,children:r})}export{i as n,r as t};
